@@ -1,0 +1,10 @@
+# Permanente instructies voor Codex en andere agents
+- Lees eerst MASTERPLAN.md, DESIGN.md, ARCHITECTURE.md, SECURITY.md, PRIVACY.md, DATABASE.md, TESTING.md en ROADMAP.md. Laatste expliciete gebruikersbesluit wint; documenteer afwijkingen.
+- Werk op develop of featurebranch; geen force push, destructieve migraties, productie-deploy, DNS-wijziging of betaalde upgrade zonder toestemming. main is releasebranch. Gebruik kleine reviewbare commits, PR, lockfile en reproduceerbare builds.
+- Ontwerp zakelijk, menselijk en toegankelijk; geen generieke AI-look, neon, verzonnen foto's, credentials, testimonials of ervaring. Gebruik bestaand logo na assetcontrole. NL standaard, EN en AR volledig; RTL testen.
+- Geen privé-CV, originele foto, geheimen, persoonlijke contactgegevens of productiegegevens in repo, logs, fixtures of client bundle. LinkedIn read-only; geen geautomatiseerd scrapen of schrijven.
+- Bouw beveiliging aan server- en databaselaag; MFA, RLS, minste rechten, private storage, validatie, rate limiting, veilige headers. Geen dummy security, geen publieke CV-URL. Gebruik testaccounts en synthetische gegevens.
+- Verifieer actuele provider- en frameworkdocumentatie, gratis limieten en rechten voor commercieel gebruik. Geen betaalde resources of kunstmatige keepalive om gratis limieten te omzeilen. Geen secrets opvragen in chat; alleen veilige environment/secret stores.
+- Voor elke wijziging: relevante lint/typecheck/unit/integratietests en build uitvoeren; noteer feitelijke resultaten, onbekenden, regressierisico en open punten. Laat falende checks niet als geslaagd zien.
+- Vraag eigenaar om goedkeuring van merkafgeleiden, publieke CV-inhoud, bedrijfsgegevens en publicatie. Als gegevens ontbreken, gebruik onzichtbare TODO's of een duidelijke testplaceholder uitsluitend in preview.
+- Houd README en ROADMAP actueel. Begin klein; eerst lokale websitepreview, vervolgens CMS/security, daarna monitoring en release. Geen claims van AVG-conformiteit of onkopieerbaarheid zonder bewijs.
